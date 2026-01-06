@@ -1,0 +1,327 @@
+{
+  "body": {
+    "child": {
+      "slivers": [
+        {
+          "child": {
+            "height": 200.0,
+            "children": [
+              {
+                "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764140170_HPMC10.jpg?im=Resize=(768,448)",
+                "fit": "cover",
+                "type": "image"
+              },
+              {
+                "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1763979434_HPMC_-_632_368_copy.jpg?im=Resize=(768,448)",
+                "fit": "cover",
+                "type": "image"
+              },
+              {
+                "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764094835_Artboard_1_copy_4.jpg?im=Resize=(768,448)",
+                "fit": "cover",
+                "type": "image"
+              },
+              {
+                "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764094925_Artboard_1_copy_6.jpg?im=Resize=(768,448)",
+                "fit": "cover",
+                "type": "image"
+              },
+              {
+                "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764149870_Artboard_1_copy_11.jpg?im=Resize=(768,448)",
+                "fit": "cover",
+                "type": "image"
+              },
+              {
+                "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764095111_Artboard_1_copy_5-1.jpg?im=Resize=(768,448)",
+                "fit": "cover",
+                "type": "image"
+              }
+            ],
+            "showIndicators": true,
+            "autoPlay": true,
+            "autoPlayInterval": 3000000,
+            "activeIndicatorColor": "0xFF8057FF",
+            "inactiveIndicatorColor": "0xFFE0E0E0",
+            "type": "carousel"
+          },
+          "type": "boxAdapter"
+        },
+        {
+          "child": {
+            "elevation": 2.0,
+            "child": {
+              "children": [
+                {
+                  "data": "Featured Products",
+                  "style": {
+                    "type": "custom",
+                    "fontSize": 20.0,
+                    "fontWeight": "bold"
+                  },
+                  "type": "text"
+                },
+                {
+                  "height": 10.0,
+                  "type": "sizedBox"
+                },
+                {
+                  "height": 600.0,
+                  "child": {
+                    "scrollDirection": "horizontal",
+                    "crossAxisCount": 2,
+                    "mainAxisSpacing": 10.0,
+                    "crossAxisSpacing": 10.0,
+                    "children": [
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764140170_HPMC10.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1763979434_HPMC_-_632_368_copy.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764094835_Artboard_1_copy_4.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764094925_Artboard_1_copy_6.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764149870_Artboard_1_copy_11.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764095111_Artboard_1_copy_5-1.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764140170_HPMC10.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1763979434_HPMC_-_632_368_copy.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764094835_Artboard_1_copy_4.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764094925_Artboard_1_copy_6.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764149870_Artboard_1_copy_11.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764095111_Artboard_1_copy_5-1.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764140170_HPMC10.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1763979434_HPMC_-_632_368_copy.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764094835_Artboard_1_copy_4.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764094925_Artboard_1_copy_6.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764149870_Artboard_1_copy_11.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764095111_Artboard_1_copy_5-1.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764140170_HPMC10.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1763979434_HPMC_-_632_368_copy.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      }
+                    ],
+                    "type": "gridView"
+                  },
+                  "type": "sizedBox"
+                }
+              ],
+              "type": "column"
+            },
+            "type": "card"
+          },
+          "type": "boxAdapter"
+        },
+        {
+          "child": {
+            "elevation": 2.0,
+            "child": {
+              "children": [
+                {
+                  "data": "Featured Products",
+                  "style": {
+                    "type": "custom",
+                    "fontSize": 20.0,
+                    "fontWeight": "bold"
+                  },
+                  "type": "text"
+                },
+                {
+                  "height": 10.0,
+                  "type": "sizedBox"
+                },
+                {
+                  "height": 400.0,
+                  "child": {
+                    "scrollDirection": "vertical",
+                    "physics": "clamping",
+                    "crossAxisCount": 2,
+                    "mainAxisSpacing": 10.0,
+                    "crossAxisSpacing": 10.0,
+                    "children": [
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764140170_HPMC10.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1763979434_HPMC_-_632_368_copy.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764094835_Artboard_1_copy_4.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764094925_Artboard_1_copy_6.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      }
+                    ],
+                    "type": "gridView"
+                  },
+                  "type": "sizedBox"
+                }
+              ],
+              "type": "column"
+            },
+            "type": "card"
+          },
+          "type": "boxAdapter"
+        },
+        {
+          "child": {
+            "elevation": 2.0,
+            "child": {
+              "children": [
+                {
+                  "data": "Featured Products",
+                  "style": {
+                    "type": "custom",
+                    "fontSize": 20.0,
+                    "fontWeight": "bold"
+                  },
+                  "type": "text"
+                },
+                {
+                  "height": 10.0,
+                  "type": "sizedBox"
+                },
+                {
+                  "height": 400.0,
+                  "child": {
+                    "scrollDirection": "horizontal",
+                    "physics": "clamping",
+                    "crossAxisCount": 2,
+                    "mainAxisSpacing": 10.0,
+                    "crossAxisSpacing": 10.0,
+                    "children": [
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1764140170_HPMC10.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      },
+                      {
+                        "src": "https://www.jiomart.com/images/cms/aw_rbslider/slides/1763979434_HPMC_-_632_368_copy.jpg?im=Resize=(768,448)",
+                        "imageType": "network",
+                        "fit": "cover",
+                        "type": "image"
+                      }
+                    ],
+                    "type": "gridView"
+                  },
+                  "type": "sizedBox"
+                }
+              ],
+              "type": "column"
+            },
+            "type": "card"
+          },
+          "type": "boxAdapter"
+        }
+      ],
+      "type": "customScrollView"
+    },
+    "type": "safeArea"
+  },
+  "type": "scaffold"
+}
